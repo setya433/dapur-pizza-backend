@@ -523,7 +523,7 @@ export interface ApiOrderOrder extends Struct.CollectionTypeSchema {
     phone: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
     statusOrder: Schema.Attribute.Enumeration<
-      ['pending', 'confirmed', 'processing', 'delivered', 'cancelled']
+      ['pending', 'confirmed', 'processing', 'delivered', 'done', 'cancelled']
     >;
     total: Schema.Attribute.Integer;
     updatedAt: Schema.Attribute.DateTime;

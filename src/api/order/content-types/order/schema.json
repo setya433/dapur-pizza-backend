@@ -39,6 +39,7 @@
         "confirmed",
         "processing",
         "delivered",
+        "done",
         "cancelled"
       ]
     },
